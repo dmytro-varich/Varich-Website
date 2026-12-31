@@ -1,0 +1,72 @@
+:root {
+
+   /* ========================================
+      ACCENT COLOR
+   ======================================== */
+   --link-color: #0066cc;
+
+  /* ========================================
+     GRAYS
+  ======================================== */
+
+  --black: #000000;
+  --gray: #8E8E93;
+  --white: #FFFFFF;
+
+
+  /* ========================================
+     SEPARATORS
+  ======================================== */
+
+  --separator: #3C3C43;
+
+
+  /* ========================================
+     LABEL COLORS — LIGHT MODE
+  ======================================== */
+
+  --label-primary: rgba(0, 0, 0, 0.85);
+  --label-secondary: rgba(0, 0, 0, 0.50);
+  --label-tertiary: rgba(0, 0, 0, 0.25);
+  --label-quaternary: rgba(0, 0, 0, 0.10);
+  --label-quinary: rgba(0, 0, 0, 0.05);
+  --label-senary: rgba(0, 0, 0, 0.03);
+
+
+  /* ========================================
+     SYSTEM COLORS
+  ======================================== */
+
+  --system-red: #FF383C;
+  --system-orange: #FF8D28;
+  --system-yellow: #FFCC00;
+  --system-green: #34C759;
+  --system-mint: #00C8B3;
+  --system-teal: #00C3D0;
+  --system-cyan: #00C0E8;
+  --system-blue: #0088FF;
+  --system-indigo: #6155F5;
+  --system-purple: #CB30E0;
+  --system-pink: #FF2D55;
+  --system-brown: #AC7F5E;
+
+
+  /* ========================================
+     WINDOW
+  ======================================== */
+
+  --window-background: #FFFFFF;
+}
+
+:root[data-theme='dark'] {
+  --link-color: #0A84FF;
+  --label-primary: rgba(255, 255, 255, 0.92);
+  --label-secondary: rgba(235, 235, 245, 0.6);
+  --label-tertiary: rgba(235, 235, 245, 0.3);
+  --label-quaternary: rgba(235, 235, 245, 0.18);
+  --label-quinary: rgba(235, 235, 245, 0.12);
+  --label-senary: rgba(235, 235, 245, 0.08);
+  --separator: rgba(84, 84, 88, 0.65);
+  --window-background: #1C1C1E;
+  --white: #FFFFFF;
+}

@@ -1,0 +1,41 @@
+:root {
+  /* ========================================
+     FONT FAMILY
+  ======================================== */
+
+  --font-family-system: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
+  --font-family: var(--font-family-system);
+  
+  /* ========================================
+     FONT SIZES
+  ======================================== */
+
+  --font-large-title: 26px;
+
+  --font-title-1: 22px;
+  --font-title-2: 17px;
+  --font-title-3: 15px;
+
+  --font-headline: 13px;
+
+  --font-body: 13px;
+  --font-callout: 12px;
+  --font-subheadline: 11px;
+
+  --font-footnote: 10px;
+  --font-caption-1: 10px;
+  --font-caption-2: 10px;
+
+
+  /* ========================================
+     FONT WEIGHTS
+  ======================================== */
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-heavy: 900;
+}

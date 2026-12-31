@@ -1,0 +1,155 @@
+.about-body {
+  box-sizing: border-box;
+  width: min(100%, var(--content-max-width));
+  margin: 0 auto;
+  padding: var(--spacing-6);
+}
+
+.about-title {
+  margin: 0 0 var(--spacing-3);
+  color: var(--label-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-title-1);
+  font-weight: var(--weight-semibold);
+}
+
+.about-introduction {
+  margin: 0;
+  color: var(--label-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-title-3);
+  font-weight: var(--weight-regular);
+  line-height: 1.5;
+}
+
+.about-separator {
+  height: 1px;
+  margin: var(--spacing-8) 0 0;
+  border: 0;
+  background-color: var(--label-quaternary);
+}
+
+.about-languages {
+  margin-top: var(--spacing-6);
+}
+
+.about-education {
+  margin-top: var(--spacing-6);
+}
+
+.about-education-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.about-education-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+}
+
+.about-institution {
+  margin: 0;
+  color: var(--label-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-title-3);
+  font-weight: var(--weight-semibold);
+  line-height: 1.4;
+}
+
+.about-education-description {
+  margin: 0;
+  color: var(--label-secondary);
+  font-family: var(--font-family);
+  font-size: var(--font-body);
+  line-height: 1.5;
+}
+
+.about-experience {
+  margin-top: var(--spacing-6);
+}
+
+.about-experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-5);
+}
+
+.about-experience-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+}
+
+.about-role {
+  margin: 0;
+  color: var(--label-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-title-3);
+  font-weight: var(--weight-semibold);
+  line-height: 1.4;
+}
+
+.about-experience-meta,
+.about-experience-description {
+  margin: 0;
+  font-family: var(--font-family);
+  font-size: var(--font-body);
+  line-height: 1.5;
+}
+
+.about-experience-meta {
+  color: var(--label-secondary);
+}
+
+.about-experience-description {
+  margin-top: var(--spacing-1);
+  color: var(--label-primary);
+}
+
+.about-language-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  margin: 0;
+  padding-left: var(--spacing-5);
+  list-style: disc;
+}
+
+.about-language {
+  color: var(--label-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-title-3);
+  line-height: 1.4;
+}
+
+.about-interests {
+  margin-top: var(--spacing-8);
+}
+
+.about-interest-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  margin: 0;
+  padding-left: var(--spacing-5);
+  list-style: disc;
+}
+
+.about-interest {
+  color: var(--label-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-title-3);
+  line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+  .about-body {
+    padding: var(--spacing-5) var(--spacing-4);
+  }
+
+  .about-title {
+    font-size: var(--font-title-2);
+  }
+}

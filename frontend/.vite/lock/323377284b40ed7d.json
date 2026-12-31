@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/home/dvar1ch/Projects/Varich-Website/personal-website",
+  "configFile": null,
+  "mode": "development",
+  "pid": 1067184,
+  "startTime": "linux:1797522104:72381598",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}

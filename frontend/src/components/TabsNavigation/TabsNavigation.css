@@ -1,0 +1,79 @@
+.tabs-navigation {
+  position: relative;
+  display: flex;
+  width: min(100%, var(--content-max-width));
+  margin: 0 auto;
+  justify-content: flex-start;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding-left: var(--spacing-5);
+  border-bottom: 1px solid var(--label-quaternary);
+}
+
+.tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: var(--spacing-1) var(--spacing-1) var(--spacing-3);
+  border: none;
+  background: none;
+
+  /* color: var(--label-primary); */
+  color: var(--label-secondary);
+  font-family: var(--font-family);
+  font-size: var(--font-title-2);
+  font-weight: var(--weight-regular);
+
+  cursor: pointer;
+  transition: color 180ms ease;
+}
+
+.tab:hover {
+  color: var(--label-primary);
+}
+
+.tab:focus-visible,
+.tab.active {
+  color: var(--label-primary);
+  font-weight: var(--weight-bold);
+}
+
+.tabs-indicator {
+  position: absolute;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--label-primary);
+  transition: left 260ms cubic-bezier(0.2, 0.8, 0.2, 1), width 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  pointer-events: none;
+}
+
+.tab:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tab,
+  .tabs-indicator {
+    transition: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .tabs-navigation {
+    justify-content: flex-start;
+    gap: var(--spacing-3);
+    padding-left: var(--spacing-3);
+    padding-right: var(--spacing-3);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .tabs-navigation::-webkit-scrollbar { display: none; }
+
+  .tab {
+    flex: 0 0 auto;
+    padding-right: 0;
+    padding-left: 0;
+  }
+}

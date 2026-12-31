@@ -1,0 +1,23 @@
+.label-tag {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 24px;
+  padding: 2px var(--spacing-2);
+  border-radius: 9999px;
+  color: var(--tag-color);
+  font-family: var(--font-family);
+  font-size: var(--font-footnote);
+  font-weight: var(--weight-medium);
+  line-height: 1.2;
+  corner-shape: superellipse(60%);
+}
+
+.label-tag--soft {
+  background-color: color-mix(in srgb, #FFFFFF 86%, var(--tag-color) 14%);
+}
+
+.label-tag--solid {
+  background-color: var(--tag-color);
+  color: var(--white);
+}

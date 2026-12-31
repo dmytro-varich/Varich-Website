@@ -1,0 +1,5 @@
+.tab-content {
+  width: min(100%, var(--content-max-width));
+  margin: 0 auto;
+  /* background-color: #F5F5F7; */
+}
